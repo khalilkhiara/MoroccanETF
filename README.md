@@ -1,0 +1,2 @@
+# MoroccanETF
+coin magic
